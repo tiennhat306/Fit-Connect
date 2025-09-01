@@ -1,0 +1,1 @@
+ALTER TABLE user_workout_sessions DROP COLUMN IF EXISTS started_at; 
